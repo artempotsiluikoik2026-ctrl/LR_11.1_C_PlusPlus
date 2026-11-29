@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ЛР 11.1 С++/ЛР 11.1 С++.vcxproj" />
+</Solution>
